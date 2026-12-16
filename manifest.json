@@ -1,0 +1,26 @@
+{
+  "name": "혜민건축",
+  "short_name": "혜민건축",
+  "description": "건축사사무소 아이엠 · 김민철 이사 혜민건축 사무실",
+  "lang": "ko",
+  "id": "/iam-office/",
+  "start_url": "/iam-office/",
+  "scope": "/iam-office/",
+  "display": "standalone",
+  "background_color": "#faf6ef",
+  "theme_color": "#faf6ef",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
